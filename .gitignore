@@ -1,0 +1,12 @@
+web/node_modules/
+web/.vite/
+web/.playwright-mcp/
+
+*.rar
+
+*.local
+*.log
+.DS_Store
+Thumbs.db
+
+.playwright-mcp/

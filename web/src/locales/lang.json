@@ -1,0 +1,42 @@
+{
+  "ui_lang": "tr",
+
+  "ui_use": "Kullan",
+  "ui_give": "Ver",
+  "ui_drop": "At",
+  "ui_close": "Kapat",
+
+  "ui_slots": "slot",
+
+  "ui_type": "Tür",
+  "ui_weight": "Ağırlık",
+  "ui_durability": "Dayanıklılık",
+  "ui_ammo": "Mermi",
+  "ammo_type": "Mermi tipi",
+  "ui_serial": "Seri numarası",
+  "ui_tint": "Çıkartma",
+  "ui_components": "Eklentiler",
+  "ui_price": "Fiyat",
+  "ui_duration": "Süre",
+
+  "ui_copy": "Seri numarasını kopyala",
+  "ui_remove_ammo": "Mermiyi kaldır",
+  "ui_removeattachments": "Eklentiyi kaldır",
+
+  "ui_usefulcontrols": "Kontroller",
+  "ui_rmb": "Slot menüsünü açar",
+  "ui_alt_lmb": "Item'ı hızlıca kullanır",
+  "ui_ctrl_lmb": "Item'ı diğer envantere aktarır",
+  "ui_shift_drag": "Sürüklerken yığını ikiye böler",
+  "ui_ctrl_shift_lmb": "Yığının yarısını diğer envantere aktarır",
+
+  "ui_rarity_common": "Yaygın",
+  "ui_rarity_rare": "Nadir",
+  "ui_rarity_epic": "Epik",
+  "ui_rarity_legend": "Efsanevi",
+
+  "ui_added": "Alındı",
+  "ui_removed": "Verildi",
+
+  "$": "₺"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "ox_inventory",
+  "private": true,
+  "version": "2.41.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@floating-ui/react": "^0.26.24",
+    "@reduxjs/toolkit": "^2.2.7",
+    "dompurify": "^3.1.7",
+    "lodash-es": "^4.17.21",
+    "marked": "^14.1.2",
+    "react": "^18.3.1",
+    "react-dnd": "^16.0.1",
+    "react-dnd-touch-backend": "^16.0.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.1.2",
+    "react-transition-group": "^4.4.5"
+  },
+  "devDependencies": {
+    "@types/lodash-es": "^4.17.12",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@types/react-transition-group": "^4.4.11",
+    "@vitejs/plugin-react": "^4.3.2",
+    "sass": "^1.79.4",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}
